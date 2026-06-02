@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <title>أركان الأسس العقارية | الرئيسية</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- شريط علوي ثابت -->
+<div class="navbar">
+    <div class="logo">
+        <i class="fas fa-building"></i> أركان الأسس
+    </div>
+    <div class="nav-links">
+        <a href="/"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="/about"><i class="fas fa-info-circle"></i> من نحن</a>
+        <a href="/services"><i class="fas fa-concierge-bell"></i> خدماتنا</a>
+        <a href="/projects"><i class="fas fa-project-diagram"></i> المشاريع</a>
+        <a href="/contact"><i class="fas fa-phone"></i> تواصل</a>
+    </div>
+</div>
+
+<!-- قسم البانر الرئيسي -->
+<header class="hero">
+    <div class="hero-content">
+        <h1>مرحبًا في <span>أركان الأسس العقارية</span></h1>
+        <p>نبني المستقبل بأسس متينة منذ 2021</p>
+        <a href="/projects" class="btn-primary"><i class="fas fa-search"></i> استكشف المشاريع</a>
+    </div>
+</header>
+
+<!-- قسم الإحصائيات -->
+<section class="stats">
+    <div class="stat-item">
+        <i class="fas fa-building"></i>
+        <h3>10+</h3>
+        <p>مشاريع منفذة</p>
+    </div>
+    <div class="stat-item">
+        <i class="fas fa-city"></i>
+        <h3>5+</h3>
+        <p>مدن في المملكة</p>
+    </div>
+    <div class="stat-item">
+        <i class="fas fa-users"></i>
+        <h3>500+</h3>
+        <p>عميل راضي</p>
+    </div>
+    <div class="stat-item">
+        <i class="fas fa-calendar-alt"></i>
+        <h3>5</h3>
+        <p>سنوات خبرة</p>
+    </div>
+</section>
+
+<!-- قسم المشاريع المميزة -->
+<section class="featured-projects">
+    <h2><i class="fas fa-star"></i> مشروعاتنا المميزة</h2>
+    <div class="project-grid">
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="مشروع مخطط بن جارالله">
+            <div class="project-info">
+                <h3>مخطط بن جارالله</h3>
+                <p><i class="fas fa-map-marker-alt"></i> خميس مشيط | <i class="fas fa-calendar"></i> 2022-2023</p>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="مشروع الثمانين">
+            <div class="project-info">
+                <h3>مشروع الثمانين</h3>
+                <p><i class="fas fa-map-marker-alt"></i> خميس مشيط | <i class="fas fa-calendar"></i> 2023</p>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" alt="مشروع المها">
+            <div class="project-info">
+                <h3>مشروع المها</h3>
+                <p><i class="fas fa-map-marker-alt"></i> الرياض | <i class="fas fa-calendar"></i> 2026</p>
+            </div>
+        </div>
+    </div>
+    <a href="/projects" class="btn-secondary">جميع المشاريع <i class="fas fa-arrow-left"></i></a>
+</section>
+
+<!-- قسم الشركاء -->
+<section class="partners">
+    <h2><i class="fas fa-handshake"></i> شركاؤنا</h2>
+    <div class="partner-logos">
+        <div class="partner-logo"><i class="fas fa-university"></i> بنك الراجحي</div>
+        <div class="partner-logo"><i class="fas fa-building"></i> شركة السدرة</div>
+        <div class="partner-logo"><i class="fas fa-industry"></i> مجموعة آل عمران</div>
+    </div>
+</section>
+
+<!-- زر العودة للأعلى -->
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>أركان الأسس العقارية</h3>
+            <p>نبني المستقبل بأسس متينة منذ 2021</p>
+        </div>
+        <div class="footer-section">
+            <h3>روابط سريعة</h3>
+            <a href="/">الرئيسية</a>
+            <a href="/about">من نحن</a>
+            <a href="/projects">المشاريع</a>
+            <a href="/contact">تواصل معنا</a>
+        </div>
+        <div class="footer-section">
+            <h3>تواصل معنا</h3>
+            <p><i class="fas fa-phone"></i> +9960580380055</p>
+            <p><i class="fas fa-envelope"></i> info@arkaan.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط - المملكة</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 جميع الحقوق محفوظة | تصميم: أركان الأسس العقارية</p>
+    </div>
+</footer>
+
+<!-- JavaScript للتأثيرات -->
+<script>
+    // زر العودة للأعلى
+    window.onscroll = function() {
+        const backToTop = document.querySelector('.back-to-top');
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    };
+
+    // تأثيرات عند الظهور
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+            }
+        });
+    });
+
+    const hiddenElements = document.querySelectorAll('.stat-item, .project-card, .partner-logo');
+    hiddenElements.forEach(el => el.classList.add('hidden'));
+    hiddenElements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <title>المشاريع المنفذة | أركان الأسس العقارية</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">
+        <i class="fas fa-building"></i> أركان الأسس
+    </div>
+    <div class="nav-links">
+        <a href="/"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="/about"><i class="fas fa-info-circle"></i> من نحن</a>
+        <a href="/services"><i class="fas fa-concierge-bell"></i> خدماتنا</a>
+        <a href="/projects"><i class="fas fa-project-diagram"></i> المشاريع</a>
+        <a href="/contact"><i class="fas fa-phone"></i> تواصل</a>
+    </div>
+</div>
+
+<header class="page-header">
+    <h1><i class="fas fa-project-diagram"></i> المشاريع المنفذة</h1>
+    <p>10 مشاريع ناجحة في خميس مشيط والرياض</p>
+</header>
+
+<div class="projects-filter">
+    <button class="filter-btn active" onclick="filterProjects('all')">جميع المشاريع</button>
+    <button class="filter-btn" onclick="filterProjects('khamis')">خميس مشيط</button>
+    <button class="filter-btn" onclick="filterProjects('riyadh')">الرياض</button>
+</div>
+
+<div class="projects-grid">
+    <!-- مشروع 1 -->
+    <div class="project-card khamis" data-year="2022">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="مخطط بن جارالله (1)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مخطط بن جارالله (1)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2022</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 2 -->
+    <div class="project-card khamis" data-year="2022">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" alt="مخطط بن جارالله (2)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مخطط بن جارالله (2)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2022</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 3 -->
+    <div class="project-card khamis" data-year="2023">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156" alt="الثمانين (3)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مشروع الثمانين (3)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2023</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 4 -->
+    <div class="project-card khamis" data-year="2023">
+        <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6" alt="الثمانين (4)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مشروع الثمانين (4)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2023</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 5 -->
+    <div class="project-card khamis" data-year="2023">
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae" alt="مخطط بن جارالله (5)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مخطط بن جارالله (5)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2023</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 6 -->
+    <div class="project-card khamis" data-year="2023">
+        <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8" alt="الطلح (6)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مشروع الطلح (6)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2023</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 7 -->
+    <div class="project-card khamis" data-year="2024">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858" alt="الوسام (7)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مشروع الوسام (7)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2024</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 8 -->
+    <div class="project-card khamis" data-year="2025">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85" alt="الموسي (8)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مشروع الموسي (8)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2025</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 9 -->
+    <div class="project-card khamis" data-year="2025">
+        <img src="https://images.unsplash.com/photo-1572120360610-d971b9d7767c" alt="درة الموسي (9)">
+        <div class="project-badge">مكتمل</div>
+        <div class="project-info">
+            <h3>مشروع درة الموسي (9)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط</p>
+            <p><i class="fas fa-calendar-alt"></i> 2025</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+
+    <!-- مشروع 10 -->
+    <div class="project-card riyadh" data-year="2026">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364" alt="المها (10)">
+        <div class="project-badge">قيد الإنشاء</div>
+        <div class="project-info">
+            <h3>مشروع المها (10)</h3>
+            <p><i class="fas fa-map-marker-alt"></i> الرياض</p>
+            <p><i class="fas fa-calendar-alt"></i> 2026</p>
+            <p><i class="fas fa-home"></i> سكني</p>
+        </div>
+    </div>
+</div>
+
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>أركان الأسس العقارية</h3>
+            <p>نبني المستقبل بأسس متينة منذ 2021</p>
+        </div>
+        <div class="footer-section">
+            <h3>روابط سريعة</h3>
+            <a href="/">الرئيسية</a>
+            <a href="/about">من نحن</a>
+            <a href="/projects">المشاريع</a>
+            <a href="/contact">تواصل معنا</a>
+        </div>
+        <div class="footer-section">
+            <h3>تواصل معنا</h3>
+            <p><i class="fas fa-phone"></i> +9960580380055</p>
+            <p><i class="fas fa-envelope"></i> info@arkaan.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط - المملكة</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 جميع الحقوق محفوظة | تصميم: أركان الأسس العقارية</p>
+    </div>
+</footer>
+
+<script>
+    // فلترة المشاريع
+    function filterProjects(category) {
+        const projects = document.querySelectorAll('.project-card');
+        const buttons = document.querySelectorAll('.filter-btn');
+
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        projects.forEach(project => {
+            if (category === 'all' || project.classList.contains(category)) {
+                project.style.display = 'block';
+            } else {
+                project.style.display = 'none';
+            }
+        });
+    }
+
+    // زر العودة للأعلى
+    window.onscroll = function() {
+        const backToTop = document.querySelector('.back-to-top');
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    };
+</script>
+
+</body>
+</html>

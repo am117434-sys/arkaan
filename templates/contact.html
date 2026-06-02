@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <title>تواصل معنا | أركان الأسس العقارية</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">
+        <i class="fas fa-building"></i> أركان الأسس
+    </div>
+    <div class="nav-links">
+        <a href="/"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="/about"><i class="fas fa-info-circle"></i> من نحن</a>
+        <a href="/services"><i class="fas fa-concierge-bell"></i> خدماتنا</a>
+        <a href="/projects"><i class="fas fa-project-diagram"></i> المشاريع</a>
+        <a href="/contact"><i class="fas fa-phone"></i> تواصل</a>
+    </div>
+</div>
+
+<header class="page-header">
+    <h1><i class="fas fa-phone"></i> تواصل معنا</h1>
+    <p>نحن هنا لمساعدتك في أي وقت</p>
+</header>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h2><i class="fas fa-info-circle"></i> معلومات الاتصال</h2>
+
+        <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+                <h3>العنوان</h3>
+                <p>خميس مشيط - المنطقة الجنوبية - المملكة العربية السعودية</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+                <h3>الهاتف</h3>
+                <p>+996580380055</p>
+            </div>
+        </div>
+
+        <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+                <h3>البريد الإلكتروني</h3>
+                <p>abdelsalam.mohamed2023@gmail.com</p>
+            </div>
+        </div>
+
+        <div class="social-links">
+            <h2><i class="fas fa-share-alt"></i> تابعنا على</h2>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-form">
+        <h2><i class="fas fa-paper-plane"></i> أرسل لنا رسالة</h2>
+        <form>
+            <div class="form-group">
+                <input type="text" placeholder="الاسم الكامل" required>
+                <i class="fas fa-user"></i>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <i class="fas fa-envelope"></i>
+            </div>
+            <div class="form-group">
+                <input type="tel" placeholder="رقم الهاتف">
+                <i class="fas fa-phone"></i>
+            </div>
+            <div class="form-group">
+                <textarea placeholder="رسالتك" rows="5" required></textarea>
+                <i class="fas fa-message"></i>
+            </div>
+            <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> إرسال الرسالة</button>
+        </form>
+    </div>
+</div>
+
+<div class="map-container">
+    <h2><i class="fas fa-map"></i> موقعنا على الخريطة</h2>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.9999999999995!2d42.000000!3d25.000000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDAwJzAwLjAiTiA0MsKwMDAwJzAwLjAIJXQi!5e0!3m2!1sar!2ssa!4v1234567890123!5m2!1sar!2ssa"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>أركان الأسس العقارية</h3>
+            <p>نبني المستقبل بأسس متينة منذ 2021</p>
+        </div>
+        <div class="footer-section">
+            <h3>روابط سريعة</h3>
+            <a href="/">الرئيسية</a>
+            <a href="/about">من نحن</a>
+            <a href="/projects">المشاريع</a>
+            <a href="/contact">تواصل معنا</a>
+        </div>
+        <div class="footer-section">
+            <h3>تواصل معنا</h3>
+            <p><i class="fas fa-phone"></i> +9960580380055</p>
+            <p><i class="fas fa-envelope"></i> info@arkaan.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط - المملكة</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 جميع الحقوق محفوظة | تصميم: أركان الأسس العقارية</p>
+    </div>
+</footer>
+
+<script>
+    window.onscroll = function() {
+        const backToTop = document.querySelector('.back-to-top');
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    };
+</script>
+
+</body>
+</html>

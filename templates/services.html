@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <title>خدماتنا | أركان الأسس العقارية</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">
+        <i class="fas fa-building"></i> أركان الأسس
+    </div>
+    <div class="nav-links">
+        <a href="/"><i class="fas fa-home"></i> الرئيسية</a>
+        <a href="/about"><i class="fas fa-info-circle"></i> من نحن</a>
+        <a href="/services"><i class="fas fa-concierge-bell"></i> خدماتنا</a>
+        <a href="/projects"><i class="fas fa-project-diagram"></i> المشاريع</a>
+        <a href="/contact"><i class="fas fa-phone"></i> تواصل</a>
+    </div>
+</div>
+
+<header class="page-header">
+    <h1><i class="fas fa-concierge-bell"></i> خدماتنا</h1>
+    <p>نوفر حلولاً عقارية شاملة تلبي جميع احتياجاتك</p>
+</header>
+
+<div class="services-container">
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="fas fa-home"></i>
+        </div>
+        <h3>تطوير المجتمعات السكنية</h3>
+        <p>بناء الفلل العصرية والأحياء السكنية المغلقة والأبراج السكنية التي توفر جميع مرافق جودة الحياة.</p>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+        <h3>التطوير التجاري</h3>
+        <p>إنشاء المراكز التجارية والمجمعات المكتبية والمعارض التي تخدم قطاع الأعمال في المدن الكبرى والناشئة.</p>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="fas fa-map"></i>
+        </div>
+        <h3>إدارة وتطوير الأراضي</h3>
+        <p>تخطيط وتطوير المخططات الكبرى وتزويدها بالبنية التحتية المتكاملة لتكون جاهزة للمشاريع النوعية.</p>
+    </div>
+
+    <div class="service-card">
+        <div class="service-icon">
+            <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>الاستشارات العقارية</h3>
+        <p>تقديم خبراتنا المتراكمة لتنفيذ مشاريع عقارية بالشراكة مع القطاعين العام والخاص.</p>
+    </div>
+</div>
+
+<div class="why-us">
+    <h2><i class="fas fa-question-circle"></i> لماذا تختارنا؟</h2>
+    <div class="why-grid">
+        <div class="why-item">
+            <i class="fas fa-check-circle"></i>
+            <h3>خبرة 5 سنوات</h3>
+            <p>في مجال التطوير العقاري</p>
+        </div>
+        <div class="why-item">
+            <i class="fas fa-star"></i>
+            <h3>جودة عالية</h3>
+            <p>معايير دولية في التنفيذ</p>
+        </div>
+        <div class="why-item">
+            <i class="fas fa-handshake"></i>
+            <h3>تعاقدات شفافة</h3>
+            <p>ضمان حقوق جميع الأطراف</p>
+        </div>
+        <div class="why-item">
+            <i class="fas fa-clock"></i>
+            <h3>تسليم في الوقت</h3>
+            <p>الالتزام بالمواعيد المحددة</p>
+        </div>
+    </div>
+</div>
+
+<a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>أركان الأسس العقارية</h3>
+            <p>نبني المستقبل بأسس متينة منذ 2021</p>
+        </div>
+        <div class="footer-section">
+            <h3>روابط سريعة</h3>
+            <a href="/">الرئيسية</a>
+            <a href="/about">من نحن</a>
+            <a href="/projects">المشاريع</a>
+            <a href="/contact">تواصل معنا</a>
+        </div>
+        <div class="footer-section">
+            <h3>تواصل معنا</h3>
+            <p><i class="fas fa-phone"></i> +9960580380055</p>
+            <p><i class="fas fa-envelope"></i> info@arkaan.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> خميس مشيط - المملكة</p>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 جميع الحقوق محفوظة | تصميم: أركان الأسس العقارية</p>
+    </div>
+</footer>
+
+<script>
+    window.onscroll = function() {
+        const backToTop = document.querySelector('.back-to-top');
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            backToTop.style.display = "block";
+        } else {
+            backToTop.style.display = "none";
+        }
+    };
+</script>
+
+</body>
+</html>
